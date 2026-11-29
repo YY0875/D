@@ -1,7 +1,6 @@
 {"spider":"./lib/Y",
 "sites": [
 {"key": "热播","name": "🔥热播┃影视","type": 3,"api": "csp_AppRJ","ext":{"url": "http://v.rbotv.cn"}},
-{"key": "爱看","name": "👀爱看┃影视","type": 3,"api": "csp_AiKan","searchable": 1,"quickSearch": 1,"filterable": 1,"ext": "http://43.248.117.123:4680"},
 {"key": "咕噜","name": "🐸咕噜┃影视","type": 3,"api": "csp_Gulu","searchable": 1,"quickSearch": 1,"filterable": 1},
       {
          "key":"苹果",
@@ -123,6 +122,7 @@
          "playerType": 2,
          "ext": "http://39.105.18.5:5565/api.php/app/"
       },
+{"key": "爱看","name": "👀爱看┃影视","type": 3,"api": "csp_AiKan","searchable": 1,"quickSearch": 1,"filterable": 1,"ext": "http://43.248.117.123:4680"},      
       {
          "key": "555影视",
          "name": "⛅555丨影视",
